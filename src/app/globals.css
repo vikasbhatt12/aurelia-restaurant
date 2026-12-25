@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/*
+ * Luxury / Creative Studio — 60 / 30 / 10 Color System
+ * 60% Dominant:  Charcoal (#161513) & Warm Ivory (#F4F0E8)
+ * 30% Secondary: Stone Surface (#22201D) / Soft Stone (#E6E0D4) & Muted Stone (#8E867B)
+ * 10% Accent:    Muted Gold (#B59A6B) / Deep Brass (#8C6F42)
+ */
+@theme inline {
+  --color-charcoal: #161513;
+  --color-stone-dark: #22201D;
+  --color-ivory: #F4F0E8;
+  --color-stone-light: #E6E0D4;
+  --color-stone: #8E867B;
+  --color-stone-muted: #5F584F;
+  --color-gold: #B59A6B;
+  --color-gold-deep: #8C6F42;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #161513;
+    color: #F4F0E8;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  body {
+    background-color: #161513;
+    color: #F4F0E8;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #B59A6B;
+    color: #161513;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #161513;
+}
+::-webkit-scrollbar-thumb {
+  background: #35312C;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B59A6B;
+}
+
+.film-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
