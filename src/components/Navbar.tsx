@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, useScroll, useSpring, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import MagneticButton from "./MagneticButton";
+import BrandLogo from "./BrandLogo";
 import { handleAnchor } from "@/lib/lenis";
 
 interface NavbarProps {
@@ -52,14 +53,10 @@ export default function Navbar({ onOpenReservation }: NavbarProps) {
           <a
             href="#top"
             onClick={(e) => handleAnchor(e, "#top")}
-            className="group flex items-baseline gap-3"
+            aria-label="Aurelia — Back to top"
+            className="group flex items-center"
           >
-            <span className="font-serif text-2xl md:text-[26px] tracking-[0.22em] text-[#F4F0E8] font-light">
-              AURELIA
-            </span>
-            <span className="hidden sm:inline-block text-[9px] uppercase tracking-[0.32em] text-[#B59A6B]">
-              SoHo · NY
-            </span>
+            <BrandLogo variant="navbar" />
           </a>
 
           <nav className="hidden lg:flex items-center gap-10">

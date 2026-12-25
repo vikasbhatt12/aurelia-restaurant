@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ArrowUpRight, Check } from "lucide-react";
 import { handleAnchor } from "@/lib/lenis";
+import BrandLogo from "./BrandLogo";
 
 interface FooterProps {
   onOpenReservation: (note?: string) => void;
@@ -105,10 +106,8 @@ export default function Footer({ onOpenReservation }: FooterProps) {
           </div>
         </div>
 
-        <div className="py-10 md:py-14 select-none">
-          <div className="font-serif font-light text-center tracking-[0.14em] leading-[0.82] text-[clamp(3.6rem,15.5vw,15rem)] text-[#F4F0E8]/[0.92]">
-            AURELIA
-          </div>
+        <div className="py-10 md:py-14">
+          <BrandLogo variant="footer" />
         </div>
 
         <div className="pt-6 border-t border-[#F4F0E8]/12 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] uppercase tracking-[0.26em] text-[#8E867B]">

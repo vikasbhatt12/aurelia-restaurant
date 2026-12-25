@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import BrandLogo from "./BrandLogo";
 
 export default function Preloader() {
   const [progress, setProgress] = useState(0);
@@ -52,11 +53,10 @@ export default function Preloader() {
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="font-serif text-4xl sm:text-6xl tracking-[0.26em] font-light text-[#F4F0E8]"
             >
-              AURELIA
+              <BrandLogo variant="preloader" />
             </motion.div>
-            <div className="mt-5 w-48 h-[1px] bg-[#F4F0E8]/15 overflow-hidden">
+            <div className="mt-6 w-48 h-[1px] bg-[#F4F0E8]/15 overflow-hidden">
               <motion.div
                 className="h-full bg-[#B59A6B]"
                 style={{ width: `${progress}%` }}

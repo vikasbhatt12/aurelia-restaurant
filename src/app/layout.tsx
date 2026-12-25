@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "AURELIA — Modern Open-Fire Fine Dining",
   description:
     "An intimate sanctuary of modern open-fire gastronomy, rare cellar vintages, and seasonal tasting menus in the heart of SoHo.",
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+  },
 };
 
 export default function RootLayout({
